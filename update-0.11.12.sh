@@ -4,7 +4,7 @@
 # يتوقف عند أول خطأ ولا يكمل. آمن لإعادة التنفيذ. لا يحذف شيئاً من بيانات الموقع.
 set -Eeuo pipefail
 V="0.11.12"
-SHA="f2ff33aefa0bb9a9e20408a58b37963cb72337a8856ebd66f386ed53fa453350"
+SHA="2345980bcf63462b662b1b9901521fafd1a27682245337061a3d565c7311898e"
 APP="${APP_DIR:-/opt/daralsalam}"
 WORK="${DS_WORK:-/root/ds-upgrade}"
 SITE="https://daralsalamclinic.duckdns.org"
